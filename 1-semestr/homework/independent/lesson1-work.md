@@ -95,3 +95,6 @@ MCCXIX = 1000 + 200 + 10 + 9 = 1219
 Д) AC4<sub>16</sub> = 4 \* 16<sup>0</sup> + 12\*16<sup>1</sup> + 10\*16<sup>2</sup> = 4 + 192 + 2560 = 2756<sub>10</sub>
 
 Е) 9D5C<sub>16</sub> = 12\*16<sup>0</sup> + 5\*16<sup>1</sup> + 13\*16<sup>2</sup> + 9\*163 = 12 + 80 + 3328 + 36864 = 40284<sub>10</sub>
+
+
+![Tasks.jpg](images/Tasks.jpg)
